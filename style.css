@@ -85,6 +85,7 @@ h3 { font-size: 1rem; margin-top: 8px; }
 .brand h1 { font-size: 1.8rem; letter-spacing: -.02em; }
 .brand h1 span { color: var(--pink); -webkit-text-stroke: 1px var(--ink); }
 .mascot { font-size: 13px; }
+.version { color: var(--muted); font-size: .75rem; }
 .wallet { display: flex; gap: 8px; flex-wrap: wrap; align-items: center; }
 .pill {
   display: flex;
