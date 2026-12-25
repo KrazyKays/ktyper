@@ -2,7 +2,7 @@
 
 (() => {
   const SAVE_KEY = "k_typer_save_v1";
-  const SAVE_VERSION = 5;
+  const SAVE_VERSION = 6;
   const TICK_MS = 200;
   const SAVE_MS = 10000;
   const OFFLINE_CAP_MS = 8 * 60 * 60 * 1000;
@@ -1114,7 +1114,7 @@
     };
     try {
       localStorage.setItem(SAVE_KEY, JSON.stringify(payload));
-    } catch (error) {
+    } catch {
       storageOk = false;
       setMessage("Sauvegarde indisponible : la partie continue sans enregistrement.");
     }
@@ -1133,7 +1133,7 @@
     let raw;
     try {
       raw = localStorage.getItem(SAVE_KEY);
-    } catch (error) {
+    } catch {
       storageOk = false;
       return 0;
     }
@@ -1179,7 +1179,7 @@
       loaded.rebirths = data.rebirths;
       Object.assign(state, loaded);
       return Math.min(Math.max(0, Date.now() - data.savedAt), OFFLINE_CAP_MS);
-    } catch (error) {
+    } catch {
       showNotice("Nouvelle version ou sauvegarde invalide : une nouvelle partie démarre !");
       return 0;
     }

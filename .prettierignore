@@ -1,0 +1,11 @@
+dist/
+test-results/
+playwright-report/
+package-lock.json
+.claude/
+docs/
+*.md
+# Fichiers du jeu antérieurs à Prettier : les reformater noierait l'historique.
+index.html
+script.js
+style.css
